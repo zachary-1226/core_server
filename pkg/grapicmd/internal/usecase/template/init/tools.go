@@ -1,0 +1,16 @@
+// +build tools
+
+package tools
+
+// tool dependencies
+import (
+	_ "github.com/golang/protobuf/protoc-gen-go"
+	_ "github.com/grpc-ecosystem/grpc-gateway/protoc-gen-grpc-gateway"
+	_ "github.com/grpc-ecosystem/grpc-gateway/protoc-gen-swagger"
+	_ "github.com/x-izumin/gex/cmd/gex"
+	_ "github.com/x-izumin/grapi/cmd/core_server"
+	_ "github.com/x-izumin/grapi/cmd/grapi-gen-command"
+	_ "github.com/x-izumin/grapi/cmd/grapi-gen-scaffold-service"
+	_ "github.com/x-izumin/grapi/cmd/grapi-gen-service"
+	_ "github.com/x-izumin/grapi/cmd/grapi-gen-type"
+)
